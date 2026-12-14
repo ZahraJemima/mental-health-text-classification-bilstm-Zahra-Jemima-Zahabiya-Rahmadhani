@@ -1,0 +1,4 @@
+accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,model
+73.58,74.42,64.27,68.03,73.11,TF-IDF + SVM
+73.85,77.08,61.25,66.31,73.05,TF-IDF + Logistic Regression
+58.45,70.36,34.34,36.62,55.9,TF-IDF + Multinomial NB

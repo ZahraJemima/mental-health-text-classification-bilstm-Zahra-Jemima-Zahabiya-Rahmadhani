@@ -1,0 +1,38 @@
+,,precision,precision,recall,recall,f1,f1
+,,mean,std,mean,std,mean,std
+config,cls,,,,,,
+att,Anxiety,80.28,2.33,79.28,1.47,79.75,0.99
+att,Bipolar,84.84,3.66,69.28,3.8,76.14,1.1
+att,Depression,72.16,3.14,68.24,4.91,69.96,1.33
+att,Normal,89.21,2.25,92.94,1.89,91.0,0.46
+att,Personality disorder,76.92,11.54,52.22,5.03,61.63,2.87
+att,Stress,56.41,6.14,50.83,7.02,52.84,2.58
+att,Suicidal,64.38,2.54,70.45,4.3,67.15,0.63
+att_cw,Anxiety,74.75,2.49,78.23,3.57,76.36,0.74
+att_cw,Bipolar,75.22,4.43,72.96,3.45,73.95,2.24
+att_cw,Depression,72.27,2.55,64.01,4.27,67.76,1.46
+att_cw,Normal,92.01,1.41,89.0,2.2,90.45,0.49
+att_cw,Personality disorder,58.85,11.21,52.67,4.35,55.12,5.44
+att_cw,Stress,46.37,5.74,56.16,10.1,49.93,1.63
+att_cw,Suicidal,61.59,1.33,70.71,4.18,65.76,1.23
+att_focal,Anxiety,82.46,2.22,74.36,4.75,78.09,1.99
+att_focal,Bipolar,85.91,2.16,65.84,2.13,74.5,0.81
+att_focal,Depression,68.4,3.74,71.26,5.31,69.57,1.07
+att_focal,Normal,89.82,0.96,92.19,1.39,90.98,0.41
+att_focal,Personality disorder,72.76,16.42,52.44,8.03,59.49,4.22
+att_focal,Stress,51.63,3.84,52.23,5.35,51.67,2.48
+att_focal,Suicidal,64.97,1.96,64.55,7.78,64.48,2.9
+att_ros,Anxiety,75.64,3.36,78.4,2.62,76.91,0.99
+att_ros,Bipolar,76.36,5.38,70.8,3.75,73.26,1.42
+att_ros,Depression,69.5,4.57,68.42,8.26,68.49,2.01
+att_ros,Normal,90.47,1.95,91.34,1.92,90.87,0.17
+att_ros,Personality disorder,69.13,5.38,49.78,1.83,57.85,3.01
+att_ros,Stress,47.08,2.28,50.57,4.05,48.61,0.82
+att_ros,Suicidal,65.36,3.88,64.81,10.04,64.49,3.9
+noatt,Anxiety,80.96,1.51,78.01,2.85,79.42,1.19
+noatt,Bipolar,82.93,4.92,70.64,2.11,76.18,1.32
+noatt,Depression,71.33,1.5,69.28,3.56,70.23,1.47
+noatt,Normal,89.35,1.71,93.21,1.24,91.22,0.32
+noatt,Personality disorder,78.9,8.43,42.0,4.4,54.78,5.52
+noatt,Stress,54.38,8.29,51.44,7.73,51.99,2.35
+noatt,Suicidal,64.64,3.09,68.59,4.67,66.39,1.13

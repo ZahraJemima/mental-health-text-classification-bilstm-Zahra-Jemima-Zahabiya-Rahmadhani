@@ -1,0 +1,16 @@
+{
+  "train": 40783,
+  "val": 5098,
+  "test": 5098,
+  "test_texts_also_in_train_after_preprocessing": 92,
+  "val_texts_also_in_train_after_preprocessing": 91,
+  "test_support_per_class": {
+    "Normal": 1593,
+    "Depression": 1510,
+    "Suicidal": 1064,
+    "Anxiety": 362,
+    "Bipolar": 250,
+    "Stress": 229,
+    "Personality disorder": 90
+  }
+}
